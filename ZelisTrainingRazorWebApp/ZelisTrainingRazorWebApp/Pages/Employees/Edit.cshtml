@@ -1,0 +1,24 @@
+﻿@page "{eid}"
+@model ZelisTrainingRazorWebApp.Pages.Employees.EditModel
+@{
+}
+
+<form method="post">
+    <label asp-for="Employee.EmpId">Employee ID : </label>
+    <input asp-for=Employee.EmpId" class="form-control" />
+    <hr />
+    <label asp-for="Employee.EmpName">Employee Name : </label>
+    <input asp-for=Employee.EmpName" class="form-control" />
+    <hr />
+    <label asp-for="Employee.EmpDesignation">Employee Designation : </label>
+    <input asp-for=Employee.EmpDesignation" class="form-control" />
+    <hr />
+    <label asp-for="Employee.Email">Employee Email : </label>
+    <input asp-for=Employee.Email" class="form-control" />
+    <hr />
+    <label asp-for="Employee.Phone">Employee Phone : </label>
+    <input asp-for=Employee.Phone" class="form-control" />
+    <hr />
+    <input type="submit" value="save" />
+</form>
+<a href="/Employees/Index">Back To List</a>

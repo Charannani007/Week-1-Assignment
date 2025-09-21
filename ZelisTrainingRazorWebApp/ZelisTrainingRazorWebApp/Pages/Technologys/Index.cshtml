@@ -1,0 +1,40 @@
+﻿@page
+@model ZelisTrainingRazorWebApp.Pages.Technologys.IndexModel
+@{
+}
+
+@using ZelisTrainingLibrary;
+<a class="btn btn-primary px-4 py-2 text-white" asp-area="" asp-page="/Technologys/Create" style="text-decoration: none;">Create Technology</a>
+
+
+<h2>Technology Deatils</h2>
+<table border="1" class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>TechnologyId</th>
+            <th>Name</th>
+            <th>Level</th>
+            <th>Duration</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var tech in Model.Technology)
+        {
+            <tr>
+                <td>@tech.TechnologyId</td>
+                <td>@tech.TechName</td>
+                <td>@tech.TechLevel</td>
+                <td>@tech.Duration</td>
+                <td>
+                    <a href="/Technologys/Details/@tech.TechnologyId">Details</a>   |
+                    <a href="/Technologys/Edit/@tech.TechnologyId">Edit</a>   |
+                    <a href="/Technologys/Delete/@tech.TechnologyId">Delete</a>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>
+
+<td><a href="/Technologys/Level" class="btn btn-outline-primary mb-2 w-100">Techologies By Level</a>

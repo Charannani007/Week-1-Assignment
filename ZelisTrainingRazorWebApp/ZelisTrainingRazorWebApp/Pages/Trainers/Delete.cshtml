@@ -1,0 +1,28 @@
+﻿@page "{tid}"
+@model ZelisTrainingRazorWebApp.Pages.Trainers.DeleteModel
+@{
+}
+
+
+<h2>Trainer Details</h2>
+<label asp-for="Trainer.TrainerId">Trainery ID : </label>
+@Model.Trainer.TrainerId
+<br />
+<label asp-for="Trainer.TrainerName">Trainer Name : </label>
+@Model.Trainer.TrainerName
+<br />
+<label asp-for="Trainer.TrainerType">Trainer Type ('I','E') : </label>
+@Model.Trainer.TrainerType
+<br />
+<label asp-for="Trainer.Email">Email : </label>
+@Model.Trainer.Email
+<br />
+<label asp-for="Trainer.Phone">Phone : </label>
+@Model.Trainer.Phone
+<br />
+<br />
+<form method="post" class="mb-3">
+    <input type="submit" value="Delete" class="btn btn-danger" />
+</form>
+
+<a href="/Trainers/Index" class="btn btn-secondary">Back To List</a>

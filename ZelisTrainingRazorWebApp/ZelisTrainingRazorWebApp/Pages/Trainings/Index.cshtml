@@ -1,0 +1,48 @@
+﻿@page
+@model ZelisTrainingRazorWebApp.Pages.Trainings.IndexModel
+@{
+}
+
+<a class="btn btn-primary px-4 py-2 text-white" asp-area="" asp-page="/Trainings/Create" style="text-decoration: none;">Create Training</a>
+
+
+<h2>Training Deatils</h2>
+<table border="1" class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>TrainingId</th>
+            <th>TrainerId</th>
+            <th>TechnologyId</th>
+            <th>StartDate</th>
+            <th>EndDate</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var train in Model.training)
+        {
+            <tr>
+                <td>@train.TrainingId</td>
+                <td>@train.TrainerId</td>
+                <td>@train.TechnologyId</td>
+                <td>@train.StartDate</td>
+                <td>@train.EndDate</td>
+                <td>
+                    <a href="/Trainings/Details/@train.TrainingId">Details</a>   |
+                    <a href="/Trainings/Edit/@train.TrainingId">Edit</a>   |
+                    <a href="/Trainings/Delete/@train.TrainingId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<td>
+    <a href="/Trainings/AllTechologies" class="btn btn-outline-primary mb-2 w-100">
+        All Technologies Taught by Trainer
+    </a>
+    <br />
+    <a href="/Trainings/AllTrainings" class="btn btn-outline-primary mb-2 w-100">
+        All Trainings Conducted by Trainer
+    </a>
+</td>

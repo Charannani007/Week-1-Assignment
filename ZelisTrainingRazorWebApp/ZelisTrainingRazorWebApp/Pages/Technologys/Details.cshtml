@@ -1,0 +1,21 @@
+﻿@page "{tid}"
+@model ZelisTrainingRazorWebApp.Pages.Technologys.DetailsModel
+@{
+}
+
+@using ZelisTrainingLibrary;
+<h2>Technology Details</h2>
+<label asp-for="Technology.TechnologyId">Technology ID : </label>
+@Model.Technology.TechnologyId
+<br />
+<label asp-for="Technology.TechName">Technology Name : </label>
+@Model.Technology.TechName
+<br />
+<label asp-for="Technology.TechLevel">Level : </label>
+@Model.Technology.TechLevel
+<br />
+<label asp-for="Technology.Duration">Duration : </label>
+@Model.Technology.Duration
+<br />
+<br />
+<a href="/Technologys/Index" class="btn btn-secondary">Back To List</a>

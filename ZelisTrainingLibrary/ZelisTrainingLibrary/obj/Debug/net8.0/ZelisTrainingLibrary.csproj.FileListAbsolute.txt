@@ -1,0 +1,12 @@
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\bin\Debug\net8.0\ZelisTrainingLibrary.deps.json
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\bin\Debug\net8.0\ZelisTrainingLibrary.dll
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\bin\Debug\net8.0\ZelisTrainingLibrary.pdb
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\ZelisTrainingLibrary.csproj.AssemblyReference.cache
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\ZelisTrainingLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\ZelisTrainingLibrary.AssemblyInfoInputs.cache
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\ZelisTrainingLibrary.AssemblyInfo.cs
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\ZelisTrainingLibrary.csproj.CoreCompileInputs.cache
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\ZelisTrainingLibrary.dll
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\refint\ZelisTrainingLibrary.dll
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\ZelisTrainingLibrary.pdb
+C:\DotNet\Day4\ZelisTrainingLibrary\ZelisTrainingLibrary\obj\Debug\net8.0\ref\ZelisTrainingLibrary.dll

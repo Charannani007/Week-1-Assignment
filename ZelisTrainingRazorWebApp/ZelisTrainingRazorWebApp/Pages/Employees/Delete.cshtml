@@ -1,0 +1,28 @@
+﻿@page "{eid}"
+@model ZelisTrainingRazorWebApp.Pages.Employees.DeleteModel
+@{
+}
+
+@using ZelisTrainingLibrary;
+<h2>Delete Employee Details</h2>
+<label asp-for="Employee.EmpId">Employee ID : </label>
+@Model.Employee.EmpId
+<br />
+<label asp-for="Employee.EmpName">Employee Name : </label>
+@Model.Employee.EmpName
+<br />
+<label asp-for="Employee.EmpDesignation">Employee Designation : </label>
+@Model.Employee.EmpDesignation
+<br />
+<label asp-for="Employee.Email">Employee Email : </label>
+@Model.Employee.Email
+<br />
+<label asp-for="Employee.Phone">Employee Phone : </label>
+@Model.Employee.Phone
+<br />
+<br />
+<form method="post" class="mb-3">
+    <input type="submit" value="Delete" class="btn btn-danger" />
+</form>
+
+<a href="/Employees/Index" class="btn btn-secondary">Back To List</a>

@@ -1,0 +1,26 @@
+﻿@page "{eid}"
+@model ZelisTrainingRazorWebApp.Pages.Technologys.DeleteModel
+@{
+}
+
+@using ZelisTrainingLibrary;
+<h2>Delete Technology Details</h2>
+<label asp-for="Technology.TechnologyId">Technology ID : </label>
+@Model.Technology.TechnologyId
+<br />
+<label asp-for="Technology.TechName">Technology Name : </label>
+@Model.Technology.TechName
+<br />
+<label asp-for="Technology.TechLevel">Level : </label>
+@Model.Technology.TechLevel
+<br />
+<label asp-for="Technology.Duration">Durayion : </label>
+@Model.Technology.Duration
+<br />
+<br />
+<form method="post" class="mb-3">
+    <input type="submit" value="Delete" class="btn btn-danger" />
+</form>
+
+<a href="/Technologys/Index" class="btn btn-secondary">Back To List</a>
+

@@ -1,0 +1,968 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\technologys\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\technologys\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\employees\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\employees\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\technologys\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\technologys\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\employees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\employees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\technologys\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\technologys\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\employees\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\employees\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\status.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\status.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\technologys\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\technologys\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\technologys\\level.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\technologys\\level.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\technologys\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\technologys\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\type.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\type.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\type.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\type.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\trainingdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\trainingdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\trainingdetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\trainingdetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\trainerdeatils.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\trainerdeatils.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\trainerdeatils.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\trainerdeatils.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\status.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\status.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\employees\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\employees\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\DotNet\\Day4\\ZelisTrainingLibrary\\ZelisTrainingLibrary\\Repos\\ADOTrainee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\employees\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\employees\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainees\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainees\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\employees\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\employees\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\employees\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\employees\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\alltrainings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\alltrainings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\alltrainings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\alltrainings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\alltechologies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\alltechologies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\alltechologies.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\alltechologies.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\technologys\\level.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\technologys\\level.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainings\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainings\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|c:\\dotnet\\day4\\zelistrainingrazorwebapp\\zelistrainingrazorwebapp\\pages\\trainers\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4598958-28E2-4082-867B-55AA231B4B49}|ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp.csproj|solutionrelative:zelistrainingrazorwebapp\\pages\\trainers\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Create.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Create.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Create.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T04:36:51.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Details.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Details.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Details.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Details.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:58:46.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Create.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Create.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Create.cshtml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:23:04.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Create.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Create.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Create.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Create.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:29:05.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Create.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Create.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Create.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Create.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:52:50.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Create.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Create.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Create.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T04:48:07.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Create.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Create.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Create.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:50:20.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Details.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Details.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Details.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T04:48:54.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Details.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Details.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Details.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T04:48:19.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Details.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Details.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Details.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T17:57:12.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Details.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Details.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Details.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T09:06:47.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Index.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Index.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:34:48.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Index.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Index.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Index.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T07:39:41.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Edit.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Edit.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:57:45.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Delete.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Delete.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Delete.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:51:21.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Delete.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Delete.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Delete.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:52:36.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Delete.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Delete.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T17:48:49.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Delete.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Delete.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Delete.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T04:48:12.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Delete.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Delete.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Delete.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T17:52:30.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Status.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Status.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Status.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Status.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Status.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T18:09:40.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Index.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Index.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:46:53.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Index.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Index.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Index.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:44:33.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Index.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Index.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Index.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T18:31:44.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Index.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Index.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Index.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACgAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:44:40.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Index.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Index.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Index.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:45:15.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Delete.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Delete.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:51:26.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Level.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Level.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Level.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Level.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Level.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwBcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:35:11.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Create.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Create.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T04:48:05.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Type.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Type.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Type.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Type.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Type.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T18:08:50.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TrainingDetails.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainingDetails.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainingDetails.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainingDetails.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainingDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T18:21:04.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Type.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Type.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Type.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Type.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Type.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:09:18.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Edit.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Edit.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:41:30.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TrainingDetails.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainingDetails.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainingDetails.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainingDetails.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainingDetails.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:21:26.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TrainerDeatils.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainerDeatils.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainerDeatils.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainerDeatils.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainerDeatils.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:00:04.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TrainerDeatils.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainerDeatils.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainerDeatils.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainerDeatils.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\TrainerDeatils.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T17:56:57.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Status.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Status.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Status.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Status.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Status.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:10:12.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Index.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Index.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:01:57.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T18:27:08.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T18:30:34.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Index.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Index.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:44:32.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Details.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Details.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:59:10.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Delete.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Delete.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:49:31.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ADOTrainee.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingLibrary\\ZelisTrainingLibrary\\Repos\\ADOTrainee.cs",
+              "RelativeDocumentMoniker": "..\\ZelisTrainingLibrary\\ZelisTrainingLibrary\\Repos\\ADOTrainee.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingLibrary\\ZelisTrainingLibrary\\Repos\\ADOTrainee.cs",
+              "RelativeToolTip": "..\\ZelisTrainingLibrary\\ZelisTrainingLibrary\\Repos\\ADOTrainee.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAcwI8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:03:27.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Delete.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Delete.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:52:28.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Edit.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Edit.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:58:06.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Details.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Details.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:06:51.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Create.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainees\\Create.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainees\\Create.cshtml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:50:23.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Create.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Create.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Create.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:51:55.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Edit.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Employees\\Edit.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Employees\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:57:51.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AllTechologies.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTechologies.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTechologies.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTechologies.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTechologies.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwB8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T06:32:50.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AllTrainings.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTrainings.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTrainings.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTrainings.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTrainings.cshtml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:22:34.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AllTrainings.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTrainings.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTrainings.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTrainings.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTrainings.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T07:22:30.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AllTechologies.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTechologies.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTechologies.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTechologies.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\AllTechologies.cshtml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA9wB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:32:54.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Level.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Level.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Level.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Technologys\\Level.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Technologys\\Level.cshtml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:33:02.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Edit.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainings\\Edit.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainings\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:39:59.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Edit.cshtml",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Edit.cshtml",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T05:43:06.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Delete.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Delete.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:51:45.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Edit.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Edit.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:41:38.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Create.cshtml.cs",
+              "ToolTip": "C:\\DotNet\\Day4\\ZelisTrainingRazorWebApp\\ZelisTrainingRazorWebApp\\Pages\\Trainers\\Create.cshtml.cs",
+              "RelativeToolTip": "ZelisTrainingRazorWebApp\\Pages\\Trainers\\Create.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:23:00.357Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

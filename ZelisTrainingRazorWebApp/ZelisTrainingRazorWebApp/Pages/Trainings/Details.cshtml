@@ -1,0 +1,24 @@
+﻿@page "{tid}"
+@model ZelisTrainingRazorWebApp.Pages.Trainings.DetailsModel
+@{
+}
+
+
+<h2>Training Details</h2>
+<label asp-for="Training.TrainingId">Training ID : </label>
+@Model.Training.TrainingId
+<br />
+<label asp-for="Training.TrainerId">Trainer Name : </label>
+@Model.Training.TrainerId
+<br />
+<label asp-for="Training.TechnologyId">Technology Id : </label>
+@Model.Training.TechnologyId
+<br />
+<label asp-for="Training.StartDate">StartDate : </label>
+@Model.Training.StartDate
+<br />
+<label asp-for="Training.EndDate">EndDate : </label>
+@Model.Training.EndDate
+<br />
+<br />
+<a href="/Trainings/Index" class="btn btn-secondary">Back To List</a>

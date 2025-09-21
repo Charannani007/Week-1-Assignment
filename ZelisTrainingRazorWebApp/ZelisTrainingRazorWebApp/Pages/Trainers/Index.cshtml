@@ -1,0 +1,41 @@
+﻿@page
+@model ZelisTrainingRazorWebApp.Pages.Trainers.IndexModel
+@{
+}
+
+@using ZelisTrainingLibrary
+<a class="btn btn-primary px-4 py-2 text-white" asp-area="" asp-page="/Trainers/Create" style="text-decoration: none;">Create Trainer</a>
+
+
+<h2>Trainer Deatils</h2>
+<table border="1" class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>TrainerId</th>
+            <th>TrainerName</th>
+            <th>Type</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var tech in Model.Trainer)
+        {
+            <tr>
+                <td>@tech.TrainerId</td>
+                <td>@tech.TrainerName</td>
+                <td>@tech.TrainerType</td>
+                <td>@tech.Email</td>
+                <td>@tech.Phone</td>
+                <td>
+                    <a href="/Trainers/Details/@tech.TrainerId">Details</a>   |
+                    <a href="/Trainers/Edit/@tech.TrainerId">Edit</a>   |
+                    <a href="/Trainers/Delete/@tech.TrainerId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<td><a href="/Trainers/Type" class="btn btn-outline-primary mb-2 w-100">Trainer By Type</a>

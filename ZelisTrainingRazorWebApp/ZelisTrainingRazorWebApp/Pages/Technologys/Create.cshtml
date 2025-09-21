@@ -1,0 +1,22 @@
+﻿@page
+@model ZelisTrainingRazorWebApp.Pages.Technologys.CreateModel
+@{
+}
+
+<h2>Add New Technology</h2>
+<form method="post">
+    <label asp-for="Technology.TechnologyId">Technology ID : </label>
+    <input asp-for=Technology.TechnologyId" class="form-control" />
+    <hr />
+    <label asp-for="Technology.TechName">Technology Name : </label>
+    <input asp-for=Technology.TechName" class="form-control" />
+    <hr />
+    <label asp-for="Technology.TechLevel">Technology TechLevel('B','I','A') : </label>
+    <input asp-for=Technology.TechLevel" class="form-control" />
+    <hr />
+    <label asp-for="Technology.Duration">Technology Duration : </label>
+    <input asp-for=Technology.Duration" class="form-control" />
+    <hr />
+    <input type="submit" value="Save" class="btn btn-primary" />
+
+</form>

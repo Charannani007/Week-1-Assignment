@@ -1,0 +1,36 @@
+﻿@page
+@model ZelisTrainingRazorWebApp.Pages.Employees.IndexModel
+@{
+}
+<a class="btn btn-primary px-4 py-2 text-white" asp-area="" asp-page="/Employees/Create" style="text-decoration: none;">Create Employee</a>
+
+<h2>Employee Deatils</h2>
+<table border="1" class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>EmpId</th>
+            <th>EmpName</th>
+            <th>Designation</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model.emp)
+        {
+            <tr>
+                <td>@emp.EmpId</td>
+                <td>@emp.EmpName</td>
+                <td>@emp.EmpDesignation</td>
+                <td>@emp.Email</td>
+                <td>@emp.Phone</td>
+                <td>
+                    <a href="/Employees/Details/@emp.EmpId">Details</a>   |
+                    <a href="/Employees/Edit/@emp.EmpId">Edit</a>   |
+                    <a href="/Employees/Delete/@emp.EmpId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
